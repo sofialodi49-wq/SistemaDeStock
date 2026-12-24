@@ -8,8 +8,8 @@
 		<version>3.5.0</version>
 		<relativePath/>
 	</parent>
-	<groupId>LuchoFarah</groupId>
-	<artifactId>gestorcatalogomusical</artifactId>
+	<groupId>SL</groupId>
+	<artifactId>sistemadestock</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name/>
 	<description/>
@@ -73,8 +73,8 @@
 			<scope>provided</scope>
 		</dependency>
 		<dependency>
-			<groupId>LuchoFarah</groupId>
-			<artifactId>gestorcatalogomusical</artifactId>
+			<groupId>SL</groupId>
+			<artifactId>sistemadestock</artifactId>
 			<version>0.0.1-SNAPSHOT</version>
 		</dependency>
 
