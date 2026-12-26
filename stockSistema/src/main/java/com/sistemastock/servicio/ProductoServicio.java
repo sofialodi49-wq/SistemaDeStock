@@ -43,4 +43,8 @@ public class ProductoServicio implements ServiceStruct<Producto,Long> {
     public List<Producto> findByCategoria(Categoria cat){
         return repo.findByCategoria(cat);
     }
+
+    public List<Producto> findByNombre(String nom){
+        return repo.findByNombre(nom);
+    }
 }

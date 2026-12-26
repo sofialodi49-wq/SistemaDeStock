@@ -1,19 +1,17 @@
 package com.sistemastock.controlador;
 
 
+import lombok.AllArgsConstructor;
 import org.springframework.web.bind.annotation.*;
 import com.sistemastock.servicio.ServiceStruct;
 
 import java.util.List;
 import java.util.Optional;
 
-public abstract class ControllerStruct <T,ID> {
+@AllArgsConstructor
+public abstract class ControllerStruct <T,ID, S extends ServiceStruct<T,ID>>{
 
-    protected final ServiceStruct<T, ID> service;
-
-    protected ControllerStruct(ServiceStruct<T, ID> service) {
-        this.service = service;
-    }
+    protected final S service;
 
     @GetMapping
     public List<T> findAll(){ return service.findAll(); }
