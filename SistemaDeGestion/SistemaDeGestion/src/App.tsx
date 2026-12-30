@@ -6,6 +6,7 @@ export const StockView = () => {
 
   return (
     <div className="container py-4 py-md-5" style={{ maxWidth: '1080px' }}>
+      
       {/* Encabezado */}
       <header className="d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3 mb-4 pb-3 border-bottom">
         <div>
@@ -81,12 +82,12 @@ export const StockView = () => {
                     required
                     defaultValue=""
                   >
-                    <option value="" disabled>
-                      Categoría...
-                    </option>
+      
+                    <option value="" disabled>Categoría...</option>
                     <option value="categoria-1">Categoría 1</option>
                     <option value="categoria-2">Categoría 2</option>
                     <option value="categoria-3">Categoría 3</option>
+                  
                   </select>
                 </div>
 
